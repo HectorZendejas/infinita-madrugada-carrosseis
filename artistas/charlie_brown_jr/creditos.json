@@ -1,0 +1,107 @@
+{
+  "Cbjr-marcao-thiago-agapito-86.jpg": {
+    "titulo": "File:Cbjr-marcao-thiago-agapito-86.jpg",
+    "autor": "Dhpito",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cbjr-marcao-thiago-agapito-86.jpg",
+    "url_original": "https://upload.wikimedia.org/wikipedia/commons/9/92/Cbjr-marcao-thiago-agapito-86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "categoria": "show",
+    "motivo": "Chorão tocando violão no palco",
+    "quem": "lider"
+  },
+  "Cbjr-marcao-thiago-agapito-49.jpg": {
+    "titulo": "File:Cbjr-marcao-thiago-agapito-49.jpg",
+    "autor": "Dhpito",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cbjr-marcao-thiago-agapito-49.jpg",
+    "url_original": "https://upload.wikimedia.org/wikipedia/commons/7/71/Cbjr-marcao-thiago-agapito-49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "categoria": "outro",
+    "motivo": "claramente não é o artista solicitado"
+  },
+  "Charlie_Brown_Jr_2012.jpg": {
+    "titulo": "File:Charlie Brown Jr. 2012.jpg",
+    "autor": "Editorial J from Porto Alegre, Brasil",
+    "licenca": "CC BY-SA 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Charlie_Brown_Jr._2012.jpg",
+    "url_original": "https://upload.wikimedia.org/wikipedia/commons/4/46/Charlie_Brown_Jr._2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "categoria": "show",
+    "motivo": "Chorão e o baterista tocando ao vivo.",
+    "quem": "banda"
+  },
+  "Charlie_Brown_Jr_-_Outubro_2012_2.jpg": {
+    "titulo": "File:Charlie Brown Jr. - Outubro 2012 (2).jpg",
+    "autor": "Editorial J",
+    "licenca": "CC BY-SA 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Charlie_Brown_Jr._-_Outubro_2012_(2).jpg",
+    "url_original": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Charlie_Brown_Jr._-_Outubro_2012_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "categoria": "show",
+    "motivo": "Chorão cantando ao vivo no palco com braços levantados",
+    "quem": "lider"
+  },
+  "Chorão_-_Charlie_Brown_Jr.jpg": {
+    "titulo": "File:Chorão - Charlie Brown Jr..jpg",
+    "autor": "Alex Carvalho",
+    "licenca": "CC BY-SA 2.0",
+    "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Chor%C3%A3o_-_Charlie_Brown_Jr..jpg",
+    "url_original": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Chor%C3%A3o_-_Charlie_Brown_Jr..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "categoria": "show",
+    "motivo": "Chorão cantando no palco para o público.",
+    "quem": "lider"
+  },
+  "_bloqueados": [
+    "File:Charlie Brown Jr. - Outubro 2012 (cropped).jpg"
+  ],
+  "_deezer_tentado": true,
+  "deezer_8691.jpg": {
+    "titulo": "Deezer: Charlie Brown Jr.",
+    "autor": "divulgação",
+    "licenca": "foto de divulgação",
+    "fonte": "deezer",
+    "pagina": "https://www.deezer.com/artist/8691",
+    "categoria": "show",
+    "motivo": "Chorão cantando ao vivo no palco",
+    "quem": "lider"
+  },
+  "_tadb_tentado": true,
+  "tadb_116251_thumb.jpg": {
+    "titulo": "TheAudioDB: Charlie Brown Jr. (strArtistThumb)",
+    "autor": "divulgação",
+    "licenca": "foto de divulgação",
+    "fonte": "theaudiodb",
+    "categoria": "jovens",
+    "motivo": "Integrantes bem jovens na foto antiga de divulgação.",
+    "quem": "banda"
+  },
+  "tadb_116251_fanart.jpg": {
+    "titulo": "TheAudioDB: Charlie Brown Jr. (strArtistFanart)",
+    "autor": "divulgação",
+    "licenca": "foto de divulgação",
+    "fonte": "theaudiodb",
+    "categoria": "jovens",
+    "motivo": "Foto promocional antiga com todos integrantes.",
+    "quem": "banda"
+  },
+  "tadb_116251_fanart2.jpg": {
+    "titulo": "TheAudioDB: Charlie Brown Jr. (strArtistFanart2)",
+    "autor": "divulgação",
+    "licenca": "foto de divulgação",
+    "fonte": "theaudiodb",
+    "categoria": "jovens",
+    "motivo": "foto antiga de divulgação com toda a banda",
+    "quem": "banda"
+  },
+  "tadb_116251_fanart3.jpg": {
+    "titulo": "TheAudioDB: Charlie Brown Jr. (strArtistFanart3)",
+    "autor": "divulgação",
+    "licenca": "foto de divulgação",
+    "fonte": "theaudiodb",
+    "categoria": "jovens",
+    "motivo": "foto antiga de divulgação com a banda toda jovem",
+    "quem": "banda"
+  }
+}

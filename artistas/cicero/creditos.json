@@ -1,0 +1,38 @@
+{
+  "_bloqueados": [],
+  "deezer_145731.jpg": {
+    "titulo": "Deezer: Cícero",
+    "autor": "divulgação",
+    "licenca": "foto de divulgação",
+    "fonte": "deezer",
+    "pagina": "https://www.deezer.com/artist/145731",
+    "categoria": "veis",
+    "motivo": "foto de divulgacao recente do artista"
+  },
+  "_deezer_tentado": true,
+  "_tadb_tentado": true,
+  "tadb_168468_thumb.jpg": {
+    "titulo": "TheAudioDB: Cícero (strArtistThumb)",
+    "autor": "divulgação",
+    "licenca": "foto de divulgação",
+    "fonte": "theaudiodb",
+    "categoria": "jovens",
+    "motivo": "foto antiga de divulgação do artista"
+  },
+  "tadb_168468_fanart.jpg": {
+    "titulo": "TheAudioDB: Cícero (strArtistFanart)",
+    "autor": "divulgação",
+    "licenca": "foto de divulgação",
+    "fonte": "theaudiodb",
+    "categoria": "veis",
+    "motivo": "foto de divulgação recente do artista"
+  },
+  "tadb_168468_fanart3.jpg": {
+    "titulo": "TheAudioDB: Cícero (strArtistFanart3)",
+    "autor": "divulgação",
+    "licenca": "foto de divulgação",
+    "fonte": "theaudiodb",
+    "categoria": "jovens",
+    "motivo": "foto antiga de divulgação do início da carreira"
+  }
+}

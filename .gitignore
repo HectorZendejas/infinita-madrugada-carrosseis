@@ -1,0 +1,14 @@
+# segredos (chave do Gemini, senha de app do Gmail)
+.env
+
+# carrosséis gerados, histórico e registro de envios (pesado / pessoal)
+saida/
+
+# brutos usados só para montar as pastas
+spotify_prints/
+Fotos spotify.zip
+
+# python / editor
+__pycache__/
+*.pyc
+.vscode/
